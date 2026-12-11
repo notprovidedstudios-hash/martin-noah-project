@@ -443,7 +443,6 @@ footer {
         letter-spacing: 3px;
     }
 }
-}
 /* LIVE SHOWS SECTION */
 
 .shows-content {
@@ -1110,3 +1109,214 @@ footer {
     background-color: #963e5b;
     transform: scale(1.05);
 }
+
+
+/* CD Store */
+
+main {
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    font-size: 1rem;
+}
+
+/* CD SHOP */
+
+#shop {
+    background: linear-gradient(
+        135deg,
+        #130f13,
+        #3d2230,
+        #21151d
+    );
+    min-height: 80vh;
+}
+
+#shop h2 {
+    font-size: 2.5rem;
+    letter-spacing: 5px;
+    text-shadow: 0 0 25px rgba(166, 107, 130, 0.4);
+}
+
+/* CD ALBUM CARDS */
+
+.cd-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 40px auto;
+}
+
+.cd-card {
+    background-color: #21151d;
+    border: 1px solid #783b52;
+    border-radius: 12px;
+    padding: 20px;
+    width: 280px;
+    margin: 0;
+    box-shadow: 0 0 25px rgba(120, 59, 82, 0.3);
+    transition: 0.3s;
+}
+
+.cd-card:hover {
+    transform: translateY(-5px);
+    border-color: #d6a3b7;
+}
+
+.cd-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cd-card figcaption {
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    margin-top: 15px;
+}
+
+.cd-card p {
+    color: #e8b7c9;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* ORDER CALCULATOR */
+
+.order-calculator {
+    max-width: 550px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #21151d;
+    border: 1px solid #783b52;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.order-calculator h3 {
+    text-align: center;
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+.order-calculator label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    color: #e1bdcb;
+}
+
+.order-calculator input,
+.order-calculator select {
+    width: 100%;
+    padding: 12px;
+    background-color: #130f13;
+    color: #f2e9ed;
+    border: 1px solid #a66b82;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.order-calculator input:focus,
+.order-calculator select:focus {
+    outline: 2px solid #d6a3b7;
+}
+
+/* CALCULATE BUTTON */
+
+#calculate {
+    width: 100%;
+    padding: 15px;
+    margin-top: 30px;
+    background-color: #722f45;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#calculate:hover {
+    background-color: #a34665;
+    box-shadow: 0 0 20px rgba(166, 107, 130, 0.4);
+}
+
+/* ORDER RESULTS */
+
+#results {
+    margin-top: 25px;
+}
+
+#results ul {
+    padding-left: 25px;
+}
+
+#results li {
+    margin-bottom: 8px;
+    color: #e1bdcb;
+}
+
+#results p {
+    color: #f2e9ed;
+}
+
+.order-total {
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-top: 1px solid #783b52;
+    padding-top: 15px;
+}
+
+/* INVALID INPUT */
+
+.order-calculator .invalid {
+    border: 2px solid #ff7777;
+}
+
+#results .error-message {
+    color: #ff9999;
+    font-weight: bold;
+}
+
+/* ORDER INFORMATION */
+
+.order-info {
+    max-width: 500px;
+    margin: 25px auto;
+    text-align: left;
+    color: #c9b4be;
+}
+
+.order-info li {
+    margin-bottom: 10px;
+}
+
+/* CD SHOP MOBILE LAYOUT */
+
+@media (max-width: 600px) {
+
+    #shop h2 {
+        font-size: 1.8rem;
+    }
+
+    .order-calculator {
+        padding: 20px;
+    }
+
+    .cd-card {
+        max-width: 100%;
+    }
+}
+
+
