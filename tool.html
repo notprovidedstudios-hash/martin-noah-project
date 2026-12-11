@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NotProvided | CD Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>NOTPROVIDED</h1>
+
+        <nav>
+            <a href="index.html#home">Home</a>
+            <a href="index.html#music">Music</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#shows">Shows</a>
+            <a href="tool.html">CD Shop</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="shop-main">
+
+        <section id="shop">
+
+            <h2>OFFICIAL CD SHOP</h2>
+
+            <p>Support NotProvided by exploring our physical albums.</p>
+
+            <p>Calculate the cost of your <strong>CD order</strong> below.</p>
+
+            <div class="cd-grid">
+
+                <figure class="cd-card">
+                    <img src="images/silhouette.jpg"
+                         alt="Silhouette album cover">
+                    <figcaption>
+                        Silhouette | <time datetime="2026">2026</time>
+                    </figcaption>
+                    <p>$15.00</p>
+                </figure>
+
+                <figure class="cd-card">
+                    <img src="images/changes.jpg"
+                         alt="Changes album cover">
+                    <figcaption>
+                        Changes | <time datetime="2026">2026</time>
+                    </figcaption>
+                    <p>$15.00</p>
+                </figure>
+
+            </div>
+
+            <div class="order-calculator">
+
+                <h3>BUILD YOUR ORDER</h3>
+
+                <label for="album">Select an album:</label>
+
+                <select id="album">
+                    <option value="silhouette">Silhouette</option>
+                    <option value="changes">Changes</option>
+                </select>
+
+                <label for="quantity">Number of CDs:</label>
+
+                <input type="number" id="quantity"
+                       min="1" max="100" value="1">
+
+                <label for="delivery">Delivery method:</label>
+
+                <select id="delivery">
+                    <option value="pickup">Local pickup - Free</option>
+                    <option value="shipping">Shipping - $5.00</option>
+                </select>
+
+                <button type="button" id="calculate">
+                    Calculate Order
+                </button>
+
+                <div id="results" aria-live="polite"></div>
+
+            </div>
+
+            <h3>ORDER INFORMATION</h3>
+
+            <ul class="order-info">
+                <li>Each physical album costs $15.00.</li>
+                <li>Local pickup is free.</li>
+                <li>Standard shipping costs $5.00 per order.</li>
+            </ul>
+
+            <p>
+                Each <abbr title="Compact Disc">CD</abbr>
+                features original music by NotProvided.
+            </p>
+
+            <p>
+                This calculator provides an estimated order total.
+                No payments are processed through this website.
+            </p>
+
+            <a href="https://open.spotify.com/artist/6RuhguS9uVADunFqV9hH0G"
+               target="_blank" rel="noopener noreferrer"
+               class="featured-button">
+                LISTEN ON SPOTIFY
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NotProvided. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
