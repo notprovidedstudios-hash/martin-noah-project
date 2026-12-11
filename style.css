@@ -1,0 +1,1112 @@
+/* GENERAL WEBSITE STYLE */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #11151c;
+    color: #e8e8e8;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+/* HEADER AND NAVIGATION */
+
+header {
+    background-color: #171c26;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 24px;
+    letter-spacing: 5px;
+    font-weight: 400;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: #d1d6df;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    color: #91a9cc;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 100px 12%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+section p {
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #b7beca;
+}
+
+/* HOMEPAGE */
+
+#home {
+    min-height: 75vh;
+    background: linear-gradient(
+        135deg,
+        #10141b,
+        #28354b,
+        #131720
+    );
+    padding: 80px 8%;
+    text-align: center;
+}
+
+#home > h2 {
+    font-size: clamp(36px, 7vw, 75px);
+    font-weight: 300;
+    letter-spacing: 8px;
+    margin: 0;
+    animation: fadeIn 2s ease-in;
+}
+
+#home > p {
+    color: #b0bed0;
+    letter-spacing: 4px;
+    font-size: 14px;
+}
+
+/* FEATURED MAGNET RELEASE */
+
+.featured-release {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 70px auto 0;
+}
+
+.featured-release img {
+    display: block;
+    width: 380px;
+    max-width: 45%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+.featured-info {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+
+#home .featured-label {
+    color: #aab8cc;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin: 0;
+}
+
+#home .featured-info h2 {
+    font-size: 48px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    margin: 15px 0;
+}
+
+#home .featured-info p {
+    color: #aab8cc;
+    margin-left: 0;
+}
+
+.featured-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+    border: 1px solid #aab8cc;
+    color: #e8e8e8;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.featured-button:hover {
+    background-color: #aab8cc;
+    color: #11151c;
+}
+
+/* SECTION BACKGROUNDS */
+
+#music {
+    background-color: #171c26;
+}
+
+#about {
+    background-color: #11151c;
+}
+
+#shows {
+    background-color: #171c26;
+}
+
+#contact {
+    background-color: #11151c;
+}
+
+/* DISCOGRAPHY */
+
+.music-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+.release {
+    min-width: 0;
+    text-align: center;
+}
+
+.release img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.release h3 {
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin: 15px 0 5px;
+}
+
+.release p {
+    font-size: 13px;
+    color: #9ba9bc;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+/* STREAMING SECTION */
+
+.streaming-section {
+    margin: 80px auto 0;
+    text-align: center;
+    max-width: 700px;
+}
+
+.streaming-section h3 {
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 4px;
+}
+
+.streaming-section p {
+    font-size: 14px;
+    color: #aab8cc;
+}
+
+.streaming-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.streaming-links a {
+    display: inline-block;
+    padding: 12px 25px;
+    border: 1px solid #aab8cc;
+    color: #e8e8e8;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.streaming-links a:hover {
+    background-color: #aab8cc;
+    color: #11151c;
+}
+
+/* ABOUT NOTPROVIDED */
+
+#about .about-layout {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    max-width: 950px;
+    margin: 50px auto 0;
+}
+
+#about .about-photo {
+    width: 280px;
+    max-width: 100%;
+}
+
+#about .about-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+#about .about-content {
+    min-width: 0;
+    text-align: left;
+}
+
+#about .about-content p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #b7beca;
+    margin: 0 0 20px;
+    max-width: none;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #0b0e14;
+    color: #778293;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* FADE-IN ANIMATION */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TABLET SCREENS */
+
+@media (max-width: 900px) {
+
+    .music-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .featured-release {
+        gap: 30px;
+    }
+
+    #about .about-layout {
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    #about .about-photo {
+        width: 220px;
+    }
+}
+
+/* PHONE SCREENS */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    section {
+        padding: 70px 8%;
+    }
+
+    #home > h2 {
+        font-size: 38px;
+        letter-spacing: 4px;
+    }
+
+    #home > p {
+        letter-spacing: 2px;
+    }
+
+    .featured-release {
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 40px;
+    }
+
+    .featured-release img {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .featured-info {
+        text-align: center;
+    }
+
+    #home .featured-info h2 {
+        font-size: 36px;
+    }
+
+    #home .featured-info p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .streaming-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .streaming-links a {
+        width: 220px;
+        max-width: 100%;
+    }
+
+    /* About section on phones */
+
+    #about .about-layout {
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: center;
+        gap: 30px;
+    }
+
+    #about .about-photo {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    #about .about-content {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 500px) {
+
+    .music-grid {
+        grid-template-columns: 1fr;
+        max-width: 300px;
+    }
+
+    #home > h2 {
+        font-size: 30px;
+        letter-spacing: 3px;
+    }
+}
+}
+/* LIVE SHOWS SECTION */
+
+.shows-content {
+    max-width: 750px;
+    margin: 40px auto 0;
+}
+
+.shows-content > h3 {
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    color: #aab8cc;
+    margin-bottom: 35px;
+}
+
+.show-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+    margin-bottom: 20px;
+    background-color: #11151c;
+    border: 1px solid #354258;
+    border-radius: 6px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.show-card:hover {
+    border-color: #91a9cc;
+    transform: translateY(-3px);
+}
+
+.show-date {
+    background-color: #28354b;
+    padding: 20px;
+    min-width: 125px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.show-date h3 {
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: #e8e8e8;
+    margin: 0;
+}
+
+.show-date p {
+    font-size: 13px;
+    color: #aab8cc;
+    margin: 5px 0 0;
+}
+
+.show-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.show-info h3 {
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: #e8e8e8;
+    margin: 0 0 10px;
+}
+
+.show-info p {
+    font-size: 14px;
+    color: #b7beca;
+    margin: 5px 0;
+    line-height: 1.7;
+}
+
+.show-info p:nth-of-type(4) {
+    color: #91a9cc;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 12px;
+}
+
+/* LIVE SHOWS ON PHONES */
+
+@media (max-width: 700px) {
+
+    .show-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 25px 20px;
+    }
+
+    .show-date {
+        width: 150px;
+    }
+
+    .show-info {
+        text-align: center;
+    }
+}
+
+/* Social media buttons */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 900px;
+    margin: 40px auto 0;
+}
+
+.social-links a {
+    display: inline-block;
+    padding: 14px 25px;
+    border: 1px solid #aab8cc;
+    color: #e8e8e8;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: #aab8cc;
+    color: #11151c;
+}
+
+/* Business email area */
+
+.contact-email {
+    margin: 80px auto 0;
+    max-width: 700px;
+}
+
+.contact-email h3 {
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.contact-email p {
+    font-size: 15px;
+    color: #b7beca;
+    margin-bottom: 30px;
+}
+
+.email-button {
+    display: inline-block;
+    padding: 14px 25px;
+    border: 1px solid #aab8cc;
+    color: #e8e8e8;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+    transition: 0.3s;
+}
+
+.email-button:hover {
+    background-color: #aab8cc;
+    color: #11151c;
+}
+
+/* Contact section on phones */
+
+@media (max-width: 700px) {
+
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .social-links a {
+        width: 220px;
+        max-width: 100%;
+    }
+
+    .contact-email {
+        margin-top: 60px;
+    }
+}
+/* NOTPROVIDED BURGUNDY WEBSITE THEME */
+
+/* Main website */
+
+body {
+    background-color: #130f13;
+    color: #f2e9ed;
+}
+
+/* Header and navigation */
+
+header {
+    background-color: #21151d;
+    border-bottom: 1px solid #512a3d;
+}
+
+nav a {
+    color: #e1bdcb;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+/* General text */
+
+section p {
+    color: #c9b4be;
+}
+
+section h2 {
+    color: #f2e9ed;
+}
+
+/* Homepage */
+
+#home {
+    background: linear-gradient(
+        135deg,
+        #130f13,
+        #512a3d,
+        #21151d
+    );
+}
+
+#home > p,
+#home .featured-label,
+#home .featured-info p {
+    color: #d6a3b7;
+}
+
+#home > h2 {
+    text-shadow: 0 0 30px rgba(166, 107, 130, 0.3);
+}
+
+/* Featured release button */
+
+.featured-button {
+    border-color: #a66b82;
+    color: #f2e9ed;
+}
+
+.featured-button:hover {
+    background-color: #a66b82;
+    color: #130f13;
+}
+
+/* Section backgrounds */
+
+#music {
+    background-color: #21151d;
+}
+
+#about {
+    background-color: #130f13;
+}
+
+#shows {
+    background: linear-gradient(
+        135deg,
+        #21151d,
+        #3d2230,
+        #21151d
+    );
+}
+
+#contact {
+    background-color: #130f13;
+}
+
+/* Discography */
+
+.release h3 {
+    color: #f2e9ed;
+}
+
+.release p {
+    color: #c99bac;
+}
+
+/* Streaming */
+
+.streaming-section p {
+    color: #c9b4be;
+}
+
+.streaming-links a {
+    border-color: #a66b82;
+    color: #f2e9ed;
+}
+
+.streaming-links a:hover {
+    background-color: #a66b82;
+    color: #130f13;
+}
+
+/* About */
+
+#about .about-content p {
+    color: #c9b4be;
+}
+
+/* Live shows */
+
+#shows h2 {
+    color: #f2e9ed;
+    text-shadow: 0 0 25px rgba(166, 107, 130, 0.5);
+}
+
+.shows-content > h3 {
+    color: #d6a3b7;
+}
+
+.show-card {
+    background: linear-gradient(
+        135deg,
+        #291923,
+        #171116
+    );
+    border-color: #783b52;
+    box-shadow: 0 0 20px rgba(120, 59, 82, 0.2);
+}
+
+.show-card::before {
+    background: #a66b82;
+    box-shadow: 0 0 15px #a66b82;
+}
+
+.show-card:hover {
+    border-color: #d6a3b7;
+    box-shadow: 0 0 35px rgba(166, 107, 130, 0.35);
+}
+
+/* Show date boxes */
+
+.show-date {
+    background: linear-gradient(
+        135deg,
+        #783b52,
+        #4a2639
+    );
+    border: 1px solid #a66b82;
+    box-shadow: 0 0 20px rgba(120, 59, 82, 0.3);
+}
+
+.show-date p {
+    color: #e1bdcb;
+}
+
+.show-info h3 {
+    color: #ffffff;
+}
+
+.show-info p {
+    color: #c9b4be;
+}
+
+.show-info p:nth-of-type(4) {
+    color: #e8b7c9;
+}
+
+/* Contact buttons */
+
+.social-links a,
+.email-button {
+    border-color: #a66b82;
+    color: #f2e9ed;
+}
+
+.social-links a:hover,
+.email-button:hover {
+    background-color: #a66b82;
+    color: #130f13;
+}
+
+.contact-email h3 {
+    color: #f2e9ed;
+}
+
+.contact-email p {
+    color: #c9b4be;
+}
+
+/* Footer */
+
+footer {
+    background-color: #0d0a0d;
+    color: #a98c99;
+}
+/* ANIMATED BURGUNDY GLOW FOR MAGNET */
+
+.featured-release img {
+    position: relative;
+    border-radius: 6px;
+
+    box-shadow:
+        0 0 25px rgba(120, 59, 82, 0.4),
+        0 0 60px rgba(120, 59, 82, 0.2);
+
+    animation: magnetGlow 4s ease-in-out infinite;
+}
+
+/* Slowly pulsing glow */
+
+@keyframes magnetGlow {
+
+    0% {
+        box-shadow:
+            0 0 20px rgba(120, 59, 82, 0.3),
+            0 0 45px rgba(120, 59, 82, 0.15);
+    }
+
+    50% {
+        box-shadow:
+            0 0 40px rgba(166, 107, 130, 0.65),
+            0 0 90px rgba(120, 59, 82, 0.35);
+    }
+
+    100% {
+        box-shadow:
+            0 0 20px rgba(120, 59, 82, 0.3),
+            0 0 45px rgba(120, 59, 82, 0.15);
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .featured-release img {
+        animation: none;
+    }
+
+}
+/* STREAMING BUTTONS */
+
+.streaming-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.streaming-buttons a {
+    background-color: #702d46;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.streaming-buttons a:hover {
+    background-color: #a34665;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px rgba(163, 70, 101, 0.4);
+}
+/* LATEST RELEASE LAYOUT */
+
+.latest-release-layout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* STREAMING BUTTONS */
+
+.streaming-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.streaming-buttons a {
+    background-color: #702d46;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    width: 220px;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.streaming-buttons a:hover {
+    background-color: #a34665;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px rgba(163, 70, 101, 0.4);
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 600px) {
+    .latest-release-layout {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+/* CLICKABLE ALBUM COVERS */
+
+.release-dropdown {
+    width: 100%;
+}
+
+.release-dropdown summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.release-dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Album cover hover effect */
+
+.release-dropdown summary img {
+    width: 100%;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.release-dropdown summary:hover img {
+    transform: scale(1.03);
+    box-shadow: 0 0 25px rgba(166, 107, 130, 0.5);
+}
+
+/* Glow when album is selected */
+
+.release-dropdown[open] summary img {
+    box-shadow: 0 0 30px rgba(166, 107, 130, 0.6);
+}
+
+/* Pop-up streaming buttons */
+
+.release-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 5px;
+    animation: releaseFade 0.3s ease;
+}
+
+.release-links a {
+    display: block;
+    background-color: #702d46;
+    color: white;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Button hover effect */
+
+.release-links a:hover {
+    background-color: #a34665;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(163, 70, 101, 0.4);
+}
+
+/* Pop-up animation */
+
+@keyframes releaseFade {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Keyboard accessibility */
+
+.release-dropdown summary:focus-visible {
+    outline: 2px solid #e1bdcb;
+    outline-offset: 5px;
+}
+
+/* Reduce animations if preferred */
+
+@media (prefers-reduced-motion: reduce) {
+    .release-links {
+        animation: none;
+    }
+
+    .release-dropdown summary img,
+    .release-links a {
+        transition: none;
+    }
+}
+
+/* ABOUT US BAND PHOTO */
+
+.band-photo {
+    display: block;
+    width: 80%;
+    max-width: 450px;
+    height: auto;
+    margin: 30px auto;
+    border-radius: 20px;
+    border: 3px solid #722f45;
+    box-shadow: 0 0 20px rgba(114, 47, 69, 0.4);
+}
+/* SUPPORT NOTPROVIDED SECTION */
+
+#support {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#support h2 {
+    color: #e8e8e8;
+    margin-bottom: 15px;
+}
+
+#support p {
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+/* VENMO QR CODE */
+
+.venmo-qr {
+    display: block;
+    width: 80%;
+    max-width: 250px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 15px;
+    border: 3px solid #722f45;
+    box-shadow: 0 0 20px rgba(114, 47, 69, 0.4);
+}
+
+/* VENMO SUPPORT BUTTON */
+
+.venmo-button {
+    display: inline-block;
+    background-color: #722f45;
+    color: white;
+    padding: 12px 28px;
+    margin-top: 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.venmo-button:hover {
+    background-color: #963e5b;
+    transform: scale(1.05);
+}
