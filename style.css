@@ -1319,4 +1319,178 @@ body {
     }
 }
 
+/* UPCOMING RELEASE - STICKING AROUND */
+
+#upcoming {
+    background: linear-gradient(
+        135deg,
+        #130f13,
+        #3d2230,
+        #130f13
+    );
+    padding: 70px 8%;
+    border-top: 1px solid #783b52;
+    border-bottom: 1px solid #783b52;
+}
+
+#upcoming .teaser-label {
+    color: #d6a3b7;
+    font-size: 0.9rem;
+    letter-spacing: 6px;
+    margin-bottom: 40px;
+}
+
+/* Upcoming release layout */
+
+.upcoming-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Mystery album cover */
+
+.mystery-cover {
+    width: 300px;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(
+        circle,
+        #512a3d,
+        #130f13
+    );
+    border: 1px solid #a66b82;
+    border-radius: 8px;
+    box-shadow: 0 0 35px rgba(166, 107, 130, 0.3);
+}
+
+.mystery-cover span {
+    font-size: 8rem;
+    font-weight: 300;
+    color: #d6a3b7;
+    animation: mysteryGlow 4s ease-in-out infinite;
+}
+
+/* Release information */
+
+.upcoming-info {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+
+#upcoming h2 {
+    font-size: 2.8rem;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+#upcoming .release-date {
+    color: #d6a3b7;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.upcoming-info p {
+    margin-left: 0;
+}
+
+/* Audio teaser player */
+
+.teaser-player {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #21151d;
+    border: 1px solid #783b52;
+    border-radius: 10px;
+}
+
+.teaser-player h3 {
+    font-size: 0.9rem;
+    font-weight: 400;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.teaser-player p {
+    font-size: 0.85rem;
+    color: #d6a3b7;
+}
+
+.teaser-player audio {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* Stay tuned text */
+
+#upcoming .coming-soon {
+    color: #d6a3b7;
+    font-size: 0.85rem;
+    letter-spacing: 6px;
+    margin-top: 40px;
+}
+
+/* Question mark animation */
+
+@keyframes mysteryGlow {
+    0%, 100% {
+        opacity: 0.6;
+        text-shadow: 0 0 10px #a66b82;
+    }
+
+    50% {
+        opacity: 1;
+        text-shadow: 0 0 35px #d6a3b7;
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+
+    .upcoming-layout {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .mystery-cover {
+        width: 250px;
+    }
+
+    .upcoming-info {
+        width: 100%;
+        text-align: center;
+    }
+
+    #upcoming h2 {
+        font-size: 1.8rem;
+    }
+
+    .upcoming-info p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .mystery-cover span {
+        animation: none;
+    }
+}
+
+
+
 
