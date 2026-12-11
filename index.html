@@ -66,182 +66,53 @@
 
         </section>
 
-/* UPCOMING RELEASE - STICKING AROUND */
+<!-- Upcoming Release Teaser -->
 
-#upcoming {
-    background: linear-gradient(
-        135deg,
-        #130f13,
-        #3d2230,
-        #130f13
-    );
-    padding: 70px 8%;
-    border-top: 1px solid #783b52;
-    border-bottom: 1px solid #783b52;
-}
+<section id="upcoming">
 
-#upcoming .teaser-label {
-    color: #d6a3b7;
-    font-size: 0.9rem;
-    letter-spacing: 6px;
-    margin-bottom: 40px;
-}
+    <p class="teaser-label">UPCOMING RELEASE</p>
 
-/* Upcoming release layout */
+    <div class="upcoming-layout">
 
-.upcoming-layout {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 50px;
-    max-width: 1000px;
-    margin: 0 auto;
-}
+        <div class="mystery-cover" role="img"
+             aria-label="Unrevealed single artwork">
+            <span>?</span>
+        </div>
 
-/* Mystery album cover */
+        <div class="upcoming-info">
 
-.mystery-cover {
-    width: 300px;
-    max-width: 100%;
-    aspect-ratio: 1 / 1;
-    flex-shrink: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background: radial-gradient(
-        circle,
-        #512a3d,
-        #130f13
-    );
-    border: 1px solid #a66b82;
-    border-radius: 8px;
-    box-shadow: 0 0 35px rgba(166, 107, 130, 0.3);
-}
+            <h2>STICKING AROUND</h2>
 
-.mystery-cover span {
-    font-size: 8rem;
-    font-weight: 300;
-    color: #d6a3b7;
-    animation: mysteryGlow 4s ease-in-out infinite;
-}
+            <p class="release-date">
+                <strong>COMING EARLY 2027</strong>
+            </p>
 
-/* Release information */
+            <p>
+                An exclusive first listen to what's next
+                for NotProvided.
+            </p>
 
-.upcoming-info {
-    flex: 1;
-    min-width: 0;
-    text-align: left;
-}
+            <div class="teaser-player">
 
-#upcoming h2 {
-    font-size: 2.8rem;
-    letter-spacing: 4px;
-    margin-bottom: 10px;
-}
+                <h3>EXCLUSIVE AUDIO TEASER</h3>
 
-#upcoming .release-date {
-    color: #d6a3b7;
-    font-size: 1rem;
-    letter-spacing: 3px;
-    margin-bottom: 20px;
-}
+                <p><em>Sticking Around</em> | 1:47</p>
 
-.upcoming-info p {
-    margin-left: 0;
-}
+                <audio controls preload="none">
+                    <source src="media/sticking-around.mp3"
+                            type="audio/mpeg">
+                    Your browser does not support audio playback.
+                </audio>
 
-/* Audio teaser player */
+            </div>
 
-.teaser-player {
-    margin-top: 30px;
-    padding: 20px;
-    background-color: #21151d;
-    border: 1px solid #783b52;
-    border-radius: 10px;
-}
+        </div>
 
-.teaser-player h3 {
-    font-size: 0.9rem;
-    font-weight: 400;
-    letter-spacing: 3px;
-    margin-bottom: 10px;
-}
+    </div>
 
-.teaser-player p {
-    font-size: 0.85rem;
-    color: #d6a3b7;
-}
+    <p class="coming-soon">STAY TUNED</p>
 
-.teaser-player audio {
-    display: block;
-    width: 100%;
-    margin-top: 15px;
-}
-
-/* Stay tuned text */
-
-#upcoming .coming-soon {
-    color: #d6a3b7;
-    font-size: 0.85rem;
-    letter-spacing: 6px;
-    margin-top: 40px;
-}
-
-/* Question mark animation */
-
-@keyframes mysteryGlow {
-    0%, 100% {
-        opacity: 0.6;
-        text-shadow: 0 0 10px #a66b82;
-    }
-
-    50% {
-        opacity: 1;
-        text-shadow: 0 0 35px #d6a3b7;
-    }
-}
-
-/* Mobile layout */
-
-@media (max-width: 700px) {
-
-    .upcoming-layout {
-        flex-direction: column;
-        gap: 30px;
-    }
-
-    .mystery-cover {
-        width: 250px;
-    }
-
-    .upcoming-info {
-        width: 100%;
-        text-align: center;
-    }
-
-    #upcoming h2 {
-        font-size: 1.8rem;
-    }
-
-    .upcoming-info p {
-        margin-left: auto;
-        margin-right: auto;
-    }
-}
-
-/* Accessibility */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .mystery-cover span {
-        animation: none;
-    }
-}
-
-
-
-
-
+</section>
 
 
         
