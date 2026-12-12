@@ -81,7 +81,8 @@ inputs and displays an error message when necessary.
 - [x] D1: getElementById and addEventListener.
 - [x] D2: createElement, appendChild, and textContent.
 - [x] D3: On-page error messages and classList.
-- [ ] D4: Final browser console verification.
+- [x] D4: Tested the interactive CD shop with valid
+      and invalid inputs with no browser console errors.
 
 ## Credits and Resources
 
